@@ -1,0 +1,18 @@
+{
+  "login": "Login",
+  "welcome": "Welcome",
+  "farmer_dashboard": "Farmer Dashboard",
+  "buyer_dashboard": "Buyer Dashboard",
+  "list_crop": "List New Crop",
+  "my_listings": "My Listings",
+  "price": "Price",
+  "quantity_available": "Quantity Available",
+  "edit_listing": "Edit Listing",
+  "make_offer": "Make Offer",
+  "list_new_crop": "List a New Crop",
+  "crop_name": "Crop Name",
+  "price_per_kg": "Price (per kg)",
+  "quantity_in_kg": "Quantity (in kg)",
+  "add_crop": "Add Crop",
+  "search_produce": "Search for Produce..."
+}

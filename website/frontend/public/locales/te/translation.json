@@ -1,0 +1,18 @@
+{
+  "login": "లాగిన్",
+  "welcome": "స్వాగతం",
+  "farmer_dashboard": "రైతు డ్యాష్‌బోర్డ్",
+  "buyer_dashboard": "కొనుగోలుదారు డ్యాష్‌బోర్డ్",
+  "list_crop": "కొత్త పంటను జాబితా చేయండి",
+  "my_listings": "నా జాబితాలు",
+  "price": "ధర",
+  "quantity_available": "అందుబాటులో ఉన్న పరిమాణం",
+  "edit_listing": "జాబితాను సవరించండి",
+  "make_offer": "ఆఫర్ చేయండి",
+  "list_new_crop": "కొత్త పంటను జాబితా చేయండి",
+  "crop_name": "పంట పేరు",
+  "price_per_kg": "ధర (కిలోకు)",
+  "quantity_in_kg": "పరిమాణం (కిలోలలో)",
+  "add_crop": "పంటను జోడించండి",
+  "search_produce": "ఉత్పత్తి కోసం శోధించండి..."
+}
